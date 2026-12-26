@@ -6,6 +6,7 @@ import {
   DragIndicator,
   Flip,
   Gesture,
+  GridOn,
   KeyboardCommandKey,
   MessageOutlined,
   MoreVert,
@@ -151,6 +152,16 @@ export const Sidebar = (props: React.PropsWithChildren) => {
               <Print />
             </ListItemIcon>
             <ListItemText primary="Print" />
+          </ListItemButton>
+          <ListItemButton
+            component={Link}
+            to={{ pathname: `/${params.lang}/crud` }}
+            selected={normalizePathname(location.pathname) === "/crud"}
+          >
+            <ListItemIcon>
+              <GridOn />
+            </ListItemIcon>
+            <ListItemText primary="CRUD" />
           </ListItemButton>
         </List>
       </Box>

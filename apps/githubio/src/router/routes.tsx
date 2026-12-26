@@ -97,6 +97,10 @@ export const createRoutes = (): RouteObject[] => {
                   path: "flip",
                   lazy: () => import("@/pages/flip/component"),
                 },
+                {
+                  path: "crud",
+                  lazy: () => import("@/pages/crud/component"),
+                },
               ],
               Component: DashLayout,
             },
